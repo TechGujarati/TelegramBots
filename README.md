@@ -63,6 +63,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@unobot](https://telegram.me/unobot) – UNO Bot.
 * [@DefendTheCastle](https://telegram.me/DefendTheCastle) - Defend your castle and battle with other players.
 * [@andys_tic_tac_toe_bot](https://t.me/andys_tic_tac_toe_bot) - [Open source](https://github.com/Zhivch1k/AndysTicTacToe) tic-tac-toe game! Play versus bot or your friend using one device.
+* [@NovaMinerRadmanBot](https://t.me/NovaMinerRadmanBot) - Earn NOVA, complete missions, play mini-games, climb the leaderboard and join gift events. NOVA is in-app points, and gift events run only when announced and funded.
 
 
 ### Bash
