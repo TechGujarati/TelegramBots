@@ -231,6 +231,7 @@ Challenge your friends in MULTIPLAYER mode!
  - [@UrlProBot](https://t.me/UrlProBot) -> [Source](https://github.com/GabrielRF/telegram-urlprobot)
  - [@m00dbot](https://t.me/m00dbot) -> [Source](https://github.com/dizballanze/m00dbot)
  - [@Ya_Disk_Bot](https://t.me/Ya_Disk_Bot) -> [Source](https://github.com/Amaimersion/yandex-disk-telegram-bot)
+ - 
  
 ### Ruby
  - [@andys_tic_tac_toe_bot](https://t.me/andys_tic_tac_toe_bot) -> [Source](https://github.com/Zhivch1k/AndysTicTacToe)
@@ -248,5 +249,9 @@ Challenge your friends in MULTIPLAYER mode!
 * [@BotFather](https://telegram.me/botfather) – Official bot to create new bot accounts and manage your existing bots.
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
 
-#### This not Mine own Bots obviously :smile: it's Just Collotion For lazy People Like Me .
+
+### Gift / NFT Deals
+- [@GiftRateApp](https://t.me/GiftRateApp) - Telegram gift/NFT below-market deal alerts and free Price Check by link (24h free trial, then Pro $5/month).
+
+####This not Mine own Bots obviously. All Bots are From TelegramBots SubReddit
 ##### Fill Free to contribute With Me ..
